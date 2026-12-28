@@ -25,6 +25,7 @@ public class StudentRecord {
         System.out.println("Passed: " + isPassed);
         System.out.println("Grade: " + grade);
         System.out.println("Student Object: " + student);
+        System.out.println("Student Details: " + student.getStudentDetails());
         System.out.println("Null Reference: " + anotherStudent);
 
         // Widening conversion: int to double (automatic)
@@ -51,4 +52,9 @@ public class StudentRecord {
 class Student {
     int id = 1;
     String course = "B.Tech";
+
+    // Returns a formatted string containing the student's ID and course.
+    String getStudentDetails() {
+        return "ID: " + id + ", Course: " + course;
+    }
 }
